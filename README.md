@@ -13,8 +13,7 @@ An **Exploratory Data Analysis** project using **Python** to study **patient age
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
-![Survival Distribution](survival_distribution.png)
+
 
 </div>
 
-🏥 Exploratory Data Analysis of Haberman's Survival Dataset using 🐍 Python, 🐼 Pandas, 🔢 NumPy, 📈 Matplotlib and 🎨 Seaborn. 🔍 Analyzing patient demographics, ❤️ survival distribution, 🧮 statistical summaries, 📦 outliers and 🔗 feature correlations through 📊 data visualization.
