@@ -17,6 +17,7 @@ An **Exploratory Data Analysis** project using **Python** to study **patient age
 
 </div>
 ---
+
 ## 📖 Project Overview
 This project focuses on Exploratory Data Analysis (EDA) of the Haberman's Survival Dataset using Python.
 
@@ -27,13 +28,18 @@ The analysis examines patient age, year of operation, positive axillary lymph no
 This project demonstrates practical data analysis skills, including data inspection, descriptive statistics, data filtering, distribution analysis, outlier detection and correlation analysis.
 
 ---
-## 🎯 Project Objectives
-- Understand the structure and characteristics of the dataset.
-- Analyze patient age distribution.
-- Examine survival and non-survival distributions.
-- Compare statistical characteristics between survival groups.
-- Identify potential outliers using boxplots.
-- Understand relationships between numerical variables.
-- Generate meaningful insights through visualizations.
+
+## 🎯 Business Problem & Objectives
+
+**❓ Problem:** Hospitals and researchers need a clear view of how patient factors relate to survival after breast cancer surgery, so they can see which patients may need closer follow-up.
+
+**✅ Objectives**
+
+📏 Summarize patient age, operation year and positive axillary nodes across the dataset
+⚖️ Measure the proportion of patients who survived 5 years or longer versus those who did not
+🔎 Compare the statistics of both survival groups to spot key differences
+📦 Understand the age distribution, spread and outliers
+🔗 Examine correlations between patient features and survival status
+💡 Turn the findings into clear insights that can guide further research
 
 ---
