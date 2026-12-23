@@ -43,3 +43,25 @@ This project demonstrates practical data analysis skills, including data inspect
 💡 Turn the findings into clear insights that can guide further research
 
 ---
+
+📂 Dataset Information
+Dataset: `haberman.csv`
+Total Records: 306 patients
+Total Features: 4 columns
+Dataset Columns
+Column	Description
+patient_age	Age of the patient
+operation_year	Year of operation as recorded in the dataset
+positive_axillary_nodes	Number of positive axillary nodes detected
+Survival_status	Patient survival status
+Survival Status Encoding
+Value	Meaning
+1	Survived
+2	Not Survived
+🛠️ Technologies & Libraries Used
+Python: Main programming language.
+Pandas: Data loading, manipulation and statistical analysis.
+NumPy: Numerical computing.
+Matplotlib: Data visualization.
+Seaborn: Statistical visualization.
+
