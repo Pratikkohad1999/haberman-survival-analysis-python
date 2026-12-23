@@ -258,19 +258,6 @@ sns.heatmap(cor, annot=True, cmap="coolwarm")
 plt.title("Correlation Matrix")
 plt.show()
 ```
-## 📈 6. Key Analysis Areas
-
-### Univariate Analysis
-Understanding individual variables through frequency distributions, value counts, countplots and histograms.
-
-### Bivariate Analysis
-Exploring relationships between two variables using barplots, scatterplots and boxplots.
-
-### Multivariate Analysis
-Using a numerical correlation matrix and heatmap to examine relationships among numerical variables.
-
-### Trend Analysis
-Grouping selling prices by manufacturing year to observe year-wise average selling-price patterns.
 
 ## 💡 7. Key Observations
 
