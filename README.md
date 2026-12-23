@@ -16,6 +16,18 @@ An **Exploratory Data Analysis** project using **Python** to study **patient age
 
 
 </div>
+
+<div align="center">
+
+    
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical_Computing-013243?logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557C)
+![Seaborn](https://img.shields.io/badge/Seaborn-Statistical_Visualization-4C72B0)
+![Project](https://img.shields.io/badge/Project-EDA-success)
+
+</div>
 ---
 
 ## 📖 Project Overview
@@ -46,12 +58,7 @@ This project demonstrates practical data analysis skills, including data inspect
 
 🏥 Haberman's Survival Dataset — Exploratory Data Analysis
 Turning historical healthcare data into clear, evidence-based insights with Python.
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-Numerical_Computing-013243?logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557C)
-![Seaborn](https://img.shields.io/badge/Seaborn-Statistical_Visualization-4C72B0)
-![Project](https://img.shields.io/badge/Project-EDA-success)
+
 ---
 📌 Project Overview
 This project performs Exploratory Data Analysis (EDA) on the Haberman's Survival Dataset. The notebook uses Python to inspect the data, assess data quality, identify and remove exact duplicate rows, summarize patient characteristics, and visualize distributions and relationships.
