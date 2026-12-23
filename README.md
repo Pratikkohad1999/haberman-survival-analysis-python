@@ -63,57 +63,83 @@ This project demonstrates practical data analysis skills, including data inspect
 **🔬 Step-by-Step Analysis Workflow**
 
 The steps below follow the supplied notebook's workflow.
+
 1️⃣ Import the required libraries
+
 ```python
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 ```
+
 2️⃣ Load the dataset
+
 The supplied notebook expects the CSV to be named `haberman.csv` and located in the notebook's working directory.
+
 ```python
 data = pd.read_csv("haberman.csv")
 ```
+
 3️⃣ Explore the first records
+
 ```python
 data.head(10)
 ```
 Review the first rows to understand the data layout and values.
+
 4️⃣ Check dataset dimensions
+
 ```python
 print("Number of rows:", data.shape[0])
 print("Number of columns:", data.shape[1])
 ```
+
 The original file contains 306 rows and 4 columns.
+
 5️⃣ Inspect data types and non-null counts
+
 ```python
 data.info()
 ```
+
 The four supplied columns are integer-valued, and all 306 rows have non-null values.
+
 6️⃣ Check missing values
+
 ```python
 missing_values = data.isnull().sum()
 print(missing_values)
 ```
+
 No missing values are present in the supplied CSV.
+
 7️⃣ Identify exact duplicate rows
+
 ```python
 print("Total duplicate records:", data.duplicated().sum())
 ```
+
 This identifies rows that repeat a previous row across all columns.
+
 8️⃣ Display duplicate rows
+
 ```python
 duplicates = data[data.duplicated()]
 print(duplicates)
 ```
+
 Inspect the repeated rows before deciding how to handle them.
+
 9️⃣ Remove exact duplicates
+
 ```python
 data = data.drop_duplicates()
 ```
 `drop_duplicates()` keeps the first occurrence by default and removes subsequent identical rows.
+
 🔟 Verify the cleaning and reset the index
+
 ```python
 print("Duplicates after removal:", data.duplicated().sum())
 print("Dataset shape:", data.shape)
@@ -123,8 +149,11 @@ data = data.reset_index(drop=True)
 print("Shape after cleaning:", data.shape)
 print("Remaining duplicates:", data.duplicated().sum())
 ```
+
 After removing 17 exact duplicate rows, the working dataset contains 289 rows and 4 columns.
+
 1️⃣1️⃣ Analyze survival status
+
 ```python
 data["Survival_status"].value_counts()
 ```
@@ -137,6 +166,7 @@ data["Survival_status"] = data["Survival_status"].replace({
 ```
 
 1️⃣2️⃣ Generate descriptive statistics and compare groups
+
 ```python
 data.describe()
 
@@ -149,6 +179,7 @@ not_Survived.describe()
 This summarizes numerical variables overall and separately for each survival group.
 
 1️⃣3️⃣ Visualize survival distribution with a pie chart
+
 ```python
 piechart = data["Survival_status"].value_counts()
 
@@ -163,6 +194,7 @@ plt.show()
 ```
 
 1️⃣4️⃣ Explore patient age with a Matplotlib histogram
+
 ```python
 plt.figure(figsize=(10, 5))
 plt.hist(data["patient_age"], bins=10, edgecolor="black")
@@ -173,6 +205,7 @@ plt.show()
 ```
 
 1️⃣5️⃣ Explore patient age with a Seaborn histogram
+
 ```python
 plt.figure(figsize=(10, 5))
 sns.histplot(
@@ -188,6 +221,7 @@ plt.show()
 ```
 
 1️⃣6️⃣ Inspect age spread with a boxplot
+
 ```python
 plt.figure(figsize=(10, 7))
 sns.boxplot(x="patient_age", data=data)
@@ -225,21 +259,36 @@ plt.title("Correlation Matrix")
 plt.show()
 ```
 
-📈 6. Key Analysis Areas
-Univariate Analysis
-Understanding age and survival status through histograms, a boxplot, a pie chart and a countplot.
-Group Comparison
-Comparing summary statistics of survivors and non-survivors.
-Multivariate Analysis
-Using a correlation matrix and heatmap to examine relationships among variables.
-💡 7. Key Observations
-Based on the cleaned data (289 records):
-210 patients (72.7%) survived and 79 (27.3%) did not, so the classes are imbalanced.
-Non-survivors had more positive nodes on average (7.5) than survivors (3.0).
-Positive nodes show the strongest correlation with survival status (r ≈ 0.28), though it is still weak.
-Average age was similar: 51.9 for survivors and 53.9 for non-survivors.
-Operation year shows almost no linear relationship with survival (r ≈ -0.01).
-These observations are descriptive and should not be interpreted as proof of causation or used for medical decisions. The dataset has no patient ID, so some identical rows may be different patients.
+## 📈 6. Key Analysis Areas
+
+Analysis Type	What Was Done	Charts / Methods
+🔹 Univariate Analysis	Understood age and survival status individually	Histograms, boxplot, pie chart, countplot
+🔸 Group Comparison	Compared survivors with non-survivors	Summary statistics
+🔺 Multivariate Analysis	Examined relationships among variables	Correlation matrix, heatmap
+---
+
+##💡 7. Key Observations
+
+Based on the cleaned data (289 records)
+⚖️ Survival Split
+Outcome	Patients	Share
+✅ Survived	210	72.7%
+❌ Not Survived	79	27.3%
+The classes are imbalanced.
+🔍 Survivors vs Non-Survivors
+Average Value	✅ Survived	❌ Not Survived
+🔬 Positive axillary nodes	3.0	7.5
+👤 Age (years)	51.9	53.9
+🎯 Takeaways
+🔬 Positive nodes show the strongest correlation with survival status (r ≈ 0.28), though it is still weak.
+👤 Age was similar in both groups.
+📅 Operation year shows almost no linear relationship with survival (r ≈ -0.01).
+> ⚠️ **Note:** These observations are descriptive and should not be interpreted as proof of causation or used for medical decisions. The dataset has no patient ID, so some identical rows may be different patients.
+>
+
+---
+
+
 ▶️ 8. How to Run This Project
 Step 1: Clone the repository.
 ```bash
