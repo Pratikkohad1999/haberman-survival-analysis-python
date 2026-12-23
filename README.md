@@ -261,7 +261,10 @@ Step 5: Open the notebook:
 `Hospital_Dataset_Habermann.ipynb`
 Run the cells sequentially.
 Important: Keep `haberman.csv` in the same folder as the notebook.
-📁 9. Repository Structure
+
+---
+## 📁 9. Repository Structure
+
 ```text
 Haberman-Survival-Analysis/
 │
@@ -270,12 +273,21 @@ Haberman-Survival-Analysis/
 ├── requirements.txt
 └── README.md
 ```
+
+
+
 ---
-👨‍💻 Author
-Praatik Kohadd
-💼 GitHub: @Pratikkohad1999
-🔗 LinkedIn: @pratik-kohad-🇮🇳-ab865719a
+
+## 👨‍💻 Author
+
+**Praatik Kohadd**
+- 💼 GitHub: [@Pratikkohad1999](https://github.com/Pratikkohad1999)
+- 🔗 LinkedIn: [@pratik-kohad-🇮🇳-ab865719a](linkedin.com/in/pratik-kohad-🇮🇳-ab865719a/)
+
 ---
+
 <div align="center">
+
 ⭐ If you found this project useful, please give it a star! ⭐
+
 </div>
