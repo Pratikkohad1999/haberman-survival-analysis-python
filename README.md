@@ -258,17 +258,13 @@ sns.heatmap(cor, annot=True, cmap="coolwarm")
 plt.title("Correlation Matrix")
 plt.show()
 ```
-
-## 📈 6. Key Analysis Areas
-
+📈 6. Key Analysis Areas
 Analysis Type	What Was Done	Charts / Methods
 🔹 Univariate Analysis	Understood age and survival status individually	Histograms, boxplot, pie chart, countplot
 🔸 Group Comparison	Compared survivors with non-survivors	Summary statistics
 🔺 Multivariate Analysis	Examined relationships among variables	Correlation matrix, heatmap
 ---
-
-##💡 7. Key Observations
-
+💡 7. Key Observations
 Based on the cleaned data (289 records)
 ⚖️ Survival Split
 Outcome	Patients	Share
@@ -284,11 +280,7 @@ Average Value	✅ Survived	❌ Not Survived
 👤 Age was similar in both groups.
 📅 Operation year shows almost no linear relationship with survival (r ≈ -0.01).
 > ⚠️ **Note:** These observations are descriptive and should not be interpreted as proof of causation or used for medical decisions. The dataset has no patient ID, so some identical rows may be different patients.
->
-
 ---
-
-
 ▶️ 8. How to Run This Project
 Step 1: Clone the repository.
 ```bash
@@ -334,9 +326,3 @@ Haberman-Survival-Analysis/
 - 🔗 LinkedIn: [@pratik-kohad-🇮🇳-ab865719a](linkedin.com/in/pratik-kohad-🇮🇳-ab865719a/)
 
 ---
-
-<div align="center">
-
-⭐ If you found this project useful, please give it a star! ⭐
-
-</div>
