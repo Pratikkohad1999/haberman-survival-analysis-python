@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏥 Haberman's Survival Analysis
+# 🏥 Haberman's Survival Analysis - EDA 
 
 ### *"Every Data Point Is a Patient."* 🎗️
 
