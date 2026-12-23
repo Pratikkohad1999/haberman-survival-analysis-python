@@ -135,6 +135,7 @@ data["Survival_status"] = data["Survival_status"].replace({
     2: "Not Survived"
 })
 ```
+
 1️⃣2️⃣ Generate descriptive statistics and compare groups
 ```python
 data.describe()
@@ -146,6 +147,7 @@ survive.describe()
 not_Survived.describe()
 ```
 This summarizes numerical variables overall and separately for each survival group.
+
 1️⃣3️⃣ Visualize survival distribution with a pie chart
 ```python
 piechart = data["Survival_status"].value_counts()
@@ -159,6 +161,7 @@ plt.pie(
 plt.title("Survived Vs Not Survived")
 plt.show()
 ```
+
 1️⃣4️⃣ Explore patient age with a Matplotlib histogram
 ```python
 plt.figure(figsize=(10, 5))
@@ -168,6 +171,7 @@ plt.xlabel("Patient Age")
 plt.ylabel("Number of Patients")
 plt.show()
 ```
+
 1️⃣5️⃣ Explore patient age with a Seaborn histogram
 ```python
 plt.figure(figsize=(10, 5))
@@ -182,6 +186,7 @@ plt.xlabel("Patient Age")
 plt.ylabel("Number of Patients")
 plt.show()
 ```
+
 1️⃣6️⃣ Inspect age spread with a boxplot
 ```python
 plt.figure(figsize=(10, 7))
@@ -190,7 +195,9 @@ plt.xlabel("Age")
 plt.ylabel("Count")
 plt.show()
 ```
+
 A boxplot helps inspect the distribution and flag potential outliers. A flagged value should be investigated, not automatically deleted.
+
 1️⃣7️⃣ Compare survival categories with a countplot
 ```python
 plt.figure(figsize=(8, 4))
@@ -200,7 +207,9 @@ plt.xlabel("Survival Status")
 plt.ylabel("Patient Count")
 plt.show()
 ```
+
 1️⃣8️⃣ Encode survival status and create a correlation heatmap
+
 The notebook converts the labels back to their original numeric codes before calculating correlations.
 ```python
 data["Survival_status"] = data["Survival_status"].replace({
@@ -216,8 +225,57 @@ plt.title("Correlation Matrix")
 plt.show()
 ```
 
-Aspiring Data Analyst | Python | SQL | Power BI | Tableau | Data Science
-GitHub: @Pratikkohad1999
+📈 6. Key Analysis Areas
+Univariate Analysis
+Understanding age and survival status through histograms, a boxplot, a pie chart and a countplot.
+Group Comparison
+Comparing summary statistics of survivors and non-survivors.
+Multivariate Analysis
+Using a correlation matrix and heatmap to examine relationships among variables.
+💡 7. Key Observations
+Based on the cleaned data (289 records):
+210 patients (72.7%) survived and 79 (27.3%) did not, so the classes are imbalanced.
+Non-survivors had more positive nodes on average (7.5) than survivors (3.0).
+Positive nodes show the strongest correlation with survival status (r ≈ 0.28), though it is still weak.
+Average age was similar: 51.9 for survivors and 53.9 for non-survivors.
+Operation year shows almost no linear relationship with survival (r ≈ -0.01).
+These observations are descriptive and should not be interpreted as proof of causation or used for medical decisions. The dataset has no patient ID, so some identical rows may be different patients.
+▶️ 8. How to Run This Project
+Step 1: Clone the repository.
+```bash
+git clone https://github.com/Pratikkohad1999/Haberman-Survival-Analysis.git
+```
+Step 2: Open the project folder.
+```bash
+cd Haberman-Survival-Analysis
+```
+Step 3: Install the required libraries.
+```bash
+pip install -r requirements.txt
+```
+Step 4: Start Jupyter Notebook.
+```bash
+jupyter notebook
+```
+Step 5: Open the notebook:
+`Hospital_Dataset_Habermann.ipynb`
+Run the cells sequentially.
+Important: Keep `haberman.csv` in the same folder as the notebook.
+📁 9. Repository Structure
+```text
+Haberman-Survival-Analysis/
+│
+├── Hospital_Dataset_Habermann.ipynb
+├── haberman.csv
+├── requirements.txt
+└── README.md
+```
 ---
-⭐ If you find this project useful, consider starring the repository.
-Thanks for visiting! Happy Learning and Happy Analyzing! 📊
+👨‍💻 Author
+Praatik Kohadd
+💼 GitHub: @Pratikkohad1999
+🔗 LinkedIn: @pratik-kohad-🇮🇳-ab865719a
+---
+<div align="center">
+⭐ If you found this project useful, please give it a star! ⭐
+</div>
